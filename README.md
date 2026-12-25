@@ -38,7 +38,7 @@ The script runs both agents on two sample messages and prints the results. To tr
 
 ## Notes
 
-- The model is set to `llama-3.3-70b-versatile` near the top of `basicoutput.py`. If Groq no longer serves it, change that line to a current model ID.
+- The model is set to `openai/gpt-oss-120b` near the top of `basicoutput.py`. If Groq no longer serves it, change that line to a current model ID.
 - `09/08/2025` style dates are read as month first.
 
 ## License
